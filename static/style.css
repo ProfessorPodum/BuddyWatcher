@@ -1,0 +1,25 @@
+body {
+    background-color: #799496;
+
+    .navbar {
+        background-color: #ACC196 !important;
+
+    }
+
+    .card {
+    background-color: #ACC196;
+    border: 2px solid #14080E;
+    border-radius: 10px;
+    color: #14080E;
+}
+
+
+    font-family: 'Modak', sans-serif;
+    font-size: 38px;
+    color: #49475B;
+
+    .recent_visitors {
+    font-size: 34px;
+    color: #14080E;
+    }
+}

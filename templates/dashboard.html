@@ -1,0 +1,25 @@
+
+{% extends "base.html" %}
+{% block title %}BuddyWatcher: Dashboard{% endblock %}
+
+{% block content %}
+<div class="row mt-4">
+
+    <!-- Main content area -->
+    <div class="col-8">
+        <h1>Welcome, {{ username }}!</h1>
+        <p>Thanks for checking on Buddy!</p>
+    </div>
+
+    <!-- Recent visitors box on the right -->
+    <div class="col-4">
+        <div class="card p-3">
+            <h5 class="card-title">Recent Visitors</h5>
+            {% for visitor in recent_visitors %}
+                <p>{{ visitor.name }} — {{ visitor.number_of_visits }} visits</p>
+            {% endfor %}
+        </div>
+    </div>
+
+</div>
+{% endblock %}

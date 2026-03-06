@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}BuddyWatcher: Login{% endblock %}
+
+{% block content %}
+
+
+<p><h1>Hello and welcome to BuddyWatcher!</h1><p>
+
+<p>Please log in with your name so that Buddy can know you're checking on him.</p>
+
+<form method="POST">
+    <input type="text" name="username" placeholder="Please enter your name" required>
+    <button type="submit">Enter</button>
+</form>
+
+<p><h1 class="recent_visitors">Recent Visitors</h1></p>
+{% for visitor in recent_visitors%}
+    <p class="recent_visitors">{{ visitor.name }} has visited {{ visitor.number_of_visits }} times!</p>
+{% endfor %}
+
+{% endblock %}
